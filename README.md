@@ -3,6 +3,36 @@
 Versions publiées de LLM Launcher, lanceur pour Windows et Linux qui fait tourner un modèle de langage
 en local (llama.cpp, NInfer et autres moteurs) et y branche un harnais de code.
 
+![Écran d'accueil : configuration du modèle à gauche, prévision de VRAM et de vitesse à droite](images/accueil.png)
+
+## Aperçu
+
+### Choisir un modèle
+
+Les modèles installés et ceux du catalogue, avec, pour chaque quantification, sa taille et la vitesse estimée sur la machine.
+
+![Écran des modèles : liste des modèles à gauche, quantifications du modèle choisi à droite](images/modeles.png)
+
+### Trouver le moteur le plus rapide
+
+Le banc lance chaque moteur tour à tour sur la machine, mesure la lecture et la génération, puis classe les résultats.
+
+| Réglages | En cours | Résultat |
+| --- | --- | --- |
+| [![Réglages du banc complet : moteurs, variantes et seuils de vitesse](images/banc-reglages.png)](images/banc-reglages.png) | [![Banc en cours : avancement et essais déjà faits](images/banc-en-cours.png)](images/banc-en-cours.png) | [![Résultat du banc : podium des moteurs avec leurs vitesses](images/banc-resultat.png)](images/banc-resultat.png) |
+
+### Suivre le modèle pendant qu'il tourne
+
+Vitesses, contexte, puissance, énergie, coût et VRAM en direct. Le harnais de code s'ouvre depuis la barre du bas.
+
+![Écran du serveur démarré : vitesses, graphiques d'activité, énergie et occupation de la VRAM](images/serveur.png)
+
+### Historique et paramètres
+
+| Historique des sessions | Paramètres |
+| --- | --- |
+| [![Historique : tokens, vitesses, énergie et coût de chaque session](images/historique.png)](images/historique.png) | [![Paramètres de l'application : version installée et mises à jour](images/parametres.png)](images/parametres.png) |
+
 ## Installer
 
 Les programmes sont sur la page des [publications](https://github.com/Oumbra/llm-launcher-releases/releases/latest). L'application est la même sous Windows et sous Linux. Il faut une carte NVIDIA et son pilote propriétaire récent, sur un processeur x86_64.
